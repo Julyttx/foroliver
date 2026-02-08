@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Anda a buscar minas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Inicio -->
+    <section id="home">
+        <h1> desafio para tontines </h1>
+        <p>toca el boton</p>
+        <button class="btn" onclick="startGame()">boton</button>
+    </section>
+
+    <!-- Juego -->
+    <section id="game" class="hidden">
+        <h1>busca minas</h1>
+
+        <div class="controls">
+            <button id="digBtn" class="control active" onclick="setMode('dig')">⛏️ Cavar</button>
+            <button id="flagBtn" class="control" onclick="setMode('flag')">🚩 Bandera</button>
+        </div>
+
+        <div id="board"></div>
+    </section>
+
+    <!-- Ganaste -->
+    <section id="win" class="hidden">
+        <h1> Tristemente, ganaste..... buscaste y encontraste minas........ </h1>
+        <button class="btn" onclick="goToMessage()">boton</button>
+    </section>
+
+    <!-- Mensaje -->
+    <section id="message" class="hidden">
+        <h1> For Oliver: </h1>
+        <p class="final-text">
+           Te amo, realmente te amo <br>
+           cada vez que hablo contigo, ya sea q este triste, feliz o enojada termino con una gran sonrisa. <br>
+           Amo todo de ti, incluso el como meneas la cola :3 <br>
+           Amo cada vez que me dices "te amo", <br>
+           cuando esas palabras vienen de ti mi dia mejora 10000000000000000 veces. <br>
+           Te adoro demasiado, aunque tengas tu romance secreto con Liam......... <br>
+           Cada vez siento mas que las palabras no alcanzan para decirte lo mucho que te amo <br>
+           Realmente lo hago, realmente te amo aunque no aceptes a las 4 bendiciones en el tim....... <br>
+           En fin, te amo, jeje. :3
+        </p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
